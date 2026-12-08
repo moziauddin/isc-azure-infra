@@ -14,7 +14,7 @@ This guide covers:
 
 All resources, including the remote state backend, live in the same Azure subscription.
 
-In Azure portal, create a new cloud chell using the cloud shell icon next to the search bar
+In Azure portal, create a new cloud shell using the cloud shell icon next to the search bar
 
 Go to portal.azure.com → Azure Active Directory → Properties
 Scroll to Access management for Azure resources
@@ -49,6 +49,8 @@ az storage container create --name $containerName --account-name $storageAccount
 
 Create new app registration for running the terraform ueries
 Give it access to the storage account as "Storage Account Contributor". At this point you should be able to create a terraform repository and run `terraform init`.
+
+You also need to ensure that the app registration (service pricipal) is added as Contributor to the Subscription so it can create things as per the below configuration.
 
 ### Adhoc commands
 

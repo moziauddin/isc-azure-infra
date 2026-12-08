@@ -95,7 +95,9 @@ resource "azurerm_network_security_group" "sg_synergetic" {
       "115.70.207.158", # Tes
       "163.47.123.232", # syntacks
       "54.253.3.251", # syntacks
-      "194.193.32.50" # isc campus ip
+      "194.193.32.50", # isc campus ip
+      "119.18.0.124", # Saba home
+      "1.157.17.39" # kashifa home
     ]
     destination_port_range     = "445"
     destination_address_prefix = "10.22.0.90" # App and SQL server
@@ -126,7 +128,9 @@ resource "azurerm_network_security_group" "sg_synergetic" {
       "115.70.207.158", # Tes
       "163.47.123.232", # syntacks
       "54.253.3.251", # syntacks
-      "194.193.32.50" # isc campus ip
+      "194.193.32.50", # isc campus ip
+      "119.18.0.124", # Saba home
+      "1.157.17.39" # kashifa home
     ]
     destination_port_range     = "1433"
     destination_address_prefix = "10.22.0.90" # App and SQL server
@@ -144,7 +148,9 @@ resource "azurerm_network_security_group" "sg_synergetic" {
       "115.70.207.158", # Tes
       "163.47.123.232", # syntacks
       "54.253.3.251", # syntacks
-      "194.193.32.50" # isc campus ip
+      "194.193.32.50", # isc campus ip
+      "119.18.0.124", # saba home
+      "1.157.17.39" # kashifa home
     ]
     destination_port_range     = "1434"
     destination_address_prefix = "10.22.0.90" # App and SQL server
